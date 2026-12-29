@@ -1,6 +1,6 @@
 {
   "name": "@cognigy/odata-v4-server-tls-support",
-  "version": "0.2.19",
+  "version": "0.3.0",
   "description": "OData V4 Server",
   "main": "build/lib/index.js",
   "typings": "build/lib/index",
@@ -83,7 +83,6 @@
     "cors": "^2.8.5",
     "deepmerge": "^4.2.2",
     "express": "^4.22.3",
-    "mongodb": "6.22.0",
     "odata-v4-literal": "^0.1.1",
     "odata-v4-metadata": "^0.1.5",
     "odata-v4-parser": "^0.1.29",
@@ -116,6 +115,7 @@
     "istanbul": "^1.1.0-alpha.1",
     "mocha": "^5.2.0",
     "mochawesome": "^3.0.2",
+    "mongodb": "7.9.1",
     "npm-watch": "^0.7.0",
     "nyc": "^12.0.2",
     "odata-v4-inmemory": "^0.1.9",
